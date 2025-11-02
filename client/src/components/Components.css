@@ -1,0 +1,7 @@
+/* CitizenPage and RegistrarDashboard specific styles */
+
+/* These styles are imported from App.css but can be customized here */
+.citizen-page,
+.registrar-dashboard {
+  min-height: calc(100vh - 200px);
+}
